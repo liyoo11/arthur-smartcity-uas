@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+npm-debug.log
+.DS_Store
+reset-db.js
+test-api.js
+test-insert.js
+fix-dom.js
+
+# Optional
+.vscode/
